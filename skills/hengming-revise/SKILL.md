@@ -33,7 +33,7 @@ description: 按 读者/ 的观感改《衡明》正文：把反馈分成硬伤�
 2. `读者/卷X-改稿.md`：有台账先读，状态是“已改／不改／停手”的，本轮不再处理。
 3. 目标章正文：`正文/卷X/年份-序号-标题.md`。
 4. 需要核时间、称呼、数字时，才读 `大纲/00`、`02`、`03`。
-5. 文笔与对话规范：按 `hengming-writing` 的 `references/文笔.md`、`references/对话去AI味.md`；本项目在 `.trae/skills/hengming-writing/references/`。
+5. 文笔与对话规范：按 `hengming-writing` 的 `references/文笔.md`、`references/对话去AI味.md`；本项目在 `skills/hengming-writing/references/`。
 
 不要读 `修改记录.md`。台账就是这一轮的记录。
 

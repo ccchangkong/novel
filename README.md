@@ -36,7 +36,11 @@
 5. **02/01 按需查**：人物称呼、技术、保密。
 6. **不读 `修改记录.md`**：日志不是设定；旧日志在 `归档/`。
 
-项目级写作 skill：[`.trae/skills/hengming-writing/SKILL.md`](.trae/skills/hengming-writing/SKILL.md)。
+项目级 skill 统一放在 [`skills/`](skills/)：
+
+- [`skills/hengming-writing/SKILL.md`](skills/hengming-writing/SKILL.md)——写正文（新写／续写／扩写／重写／修稿）
+- [`skills/hengming-reader/SKILL.md`](skills/hengming-reader/SKILL.md)——以读者身份盲读、记观感
+- [`skills/hengming-revise/SKILL.md`](skills/hengming-revise/SKILL.md)——按观感改稿、记台账
 
 ## 写作约定
 

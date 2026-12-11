@@ -1,0 +1,3 @@
+# 三个 skill 的真源在 skills/；这两处只是指向它的目录联接（junction），不纳入版本库
+.trae/skills/
+.codebuddy/skills/
