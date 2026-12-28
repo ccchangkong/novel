@@ -1,3 +1,6 @@
 # 三个 skill 的真源在 skills/；这两处只是指向它的目录联接（junction），不纳入版本库
 .trae/skills/
 .codebuddy/skills/
+
+# 导出产物（可由 scripts/export.py 重新生成）
+衡明/导出/
