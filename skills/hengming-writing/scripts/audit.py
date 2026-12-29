@@ -10,7 +10,7 @@
 1. 正文命名与文件头字段是否齐全（时间／地点／人物／主线位置／本章节次）；
 2. 文内 md 链接是否都能落到实际文件；
 3. 大纲/05 的“已写正文”是否覆盖全部正文文件；
-4. 章节命名规范（卷一至卷三 第N章-标题.md；卷四、卷五 年份-序号-标题.md）；
+4. 章节命名规范（五卷统一 第N章-标题.md）；
 5. 章内节序列连续；每章汉字数；
 6. 跨章长句重复（>=16 个汉字）；
 7. 索引／进度看板是否落后于正文（需重跑 build_index.py）；
@@ -60,12 +60,8 @@ def main(argv):
 
     # 1/4/5 命名、文件头、节序、字数
     for vol, p in chapters:
-        if vol in ("卷一", "卷二", "卷三"):
-            if not re.fullmatch(r"第[一二三四五六七八九十]+章-.+\.md", p.name):
-                errors.append(f"命名不符：{p.relative_to(ROOT)}（卷一至卷三应为 第N章-标题.md）")
-        elif vol in ("卷四", "卷五"):
-            if not re.fullmatch(r"\d{4}-\d{2}-.+\.md", p.name):
-                errors.append(f"命名不符：{p.relative_to(ROOT)}（卷四、卷五应为 年份-序号-标题.md）")
+        if vol is not None and not re.fullmatch(r"第[一二三四五六七八九十]+章-.+\.md", p.name):
+            errors.append(f"命名不符：{p.relative_to(ROOT)}（五卷统一应为 第N章-标题.md）")
         text = p.read_text(encoding="utf-8-sig")
         body = body_of(text)
         header = text[:len(text) - len(body)]
